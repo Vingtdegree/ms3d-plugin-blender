@@ -1,4 +1,4 @@
-Importateur MS3D (MilkShape 3D) pour Blender 2.80+
+Import/Export MS3D plugin addon (MilkShape 3D) for/pour Blender 2.80+
 
 MilkShape 3D (.ms3d) importer/exporter for Blender 2.80+
 
