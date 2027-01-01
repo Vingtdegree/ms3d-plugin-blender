@@ -142,6 +142,39 @@ Practical consequence: Each breaking change required a dedicated helper (_set_at
 
 ******************************
 
+Installation
+
+> **Note:** This is a **Legacy** add-on (single-file `.py` add-on, installed from a
+> ZIP or `.py` file rather than from the Blender extensions platform).
+
+1. Download the ZIP file. Do **not** extract it, except if you want to see the codes and content. The zip file is what you need to install this plugin, because it have the things needed to install this Addon.
+3. Open **Blender**.
+4. In the top menu bar, go to **Edit ▸ Preferences**.
+5. Open the **Add-ons** tab.
+6. **Check that no Milkshape3D add-on is already installed.** Having two versions
+   of the Milkshape3D add-on enabled at the same time can cause a conflict. If one
+   is present, disable or remove it first.
+7. Install the add-on. Depending on your Blender version, you will see one of:
+   - an **Install Add-on...** button at the top of the Add-ons tab — click it and
+     select the ZIP file you downloaded; or
+   - a small **dropdown arrow (⌄)** button next to the search field — click it to
+     open a menu, then choose **Install from Disk...** (or a similar entry) and
+     select the ZIP file.
+8. Once installed, the add-on may be enabled automatically. If it is not, tick the
+   checkbox next to its name in the list to enable it.
+
+Uninstallation
+
+Depending on your Blender version:
+
+- In some versions, find the add-on in the add-ons list and expand its details
+  with the arrow next to its name. An **Uninstall** button should then appear.
+- In other versions, click **Get Extensions** (or the extensions menu), open the
+  list of installable extensions and pick the corresponding add-on, then remove it
+  from there.
+  
+******************************
+
 Sole Developer of the port
 
 This package is a continuation of the original io_scene_ms3d add-on by Alexander Nussbaumer. I am the sole developer of the Blender 2.80+ port: the compatibility layer, the API migration work, the bug fixes, and the restructuring needed for Blender 2.80 through 5.0 are mine, written on top of the original codebase, which remains under its original copyright.
