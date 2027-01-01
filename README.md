@@ -167,6 +167,8 @@ Compatibility testing is still to be done, and may or may not be carried out lat
 
 As stated in the Disclaimer above, this add-on is provided "as is", without warranty of any kind; use it at your own risk.
 
+This plugin was created mainly for people who want to build their own 3D models in Blender and import them into FPM Editor. It makes it possible to bring those custom 3D models into Future Pinball.
+
 — Sylvain Favron
 
 Writing assistance: AI was used to help formulate parts of this text.
