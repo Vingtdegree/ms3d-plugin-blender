@@ -30,6 +30,15 @@ Disclaimer
 
 This add-on is provided "as is", without warranty of any kind, express or implied. The author is not liable for any damage, data loss, or issue arising from the use of this software. Since the source code is fully visible and the project is published under the GPL-2.0-or-later license, users are free to inspect, modify, and redistribute it. Use at your own risk.
 
+**********************************
+***********Important:************
+**********************************
+
+If you already have the original io_scene_ms3d add-on
+installed (the 2011 version for Blender 2.6x/2.79), uninstall it first
+before installing this port. The two share the same add-on name, and
+having both installed at the same time can cause conflicts.
+
 ****************************************
 
 Port to Blender 2.80+: Challenges encountered
